@@ -7,7 +7,7 @@ This document aims to provide a simple set of guidelines that you can follow if 
 
 
 === Release Documentation
-Users typically want different types of documentation depending on the type upgrade that they're performing.
+Users typically want different types of documentation depending on the type of upgrade that they're performing.
 
 - For a patch release, they'll typically want to see a simple list of the fixes and dependency upgrades that have happened.
 - For a minor/major release, they'll be interested in what code they need to change, what's new, and what's been deprecated.
@@ -18,15 +18,15 @@ The aim of each of these documents is to provide the information that the user n
 The documents are always provided at consistent locations, and always referred to in the same way.
 Namely:
 
-- The _changelog_ provides a simple list of the changes that have been made.
-It is available under `+https://github.com/<owner>/<repository>/releases/tag/<version>+` and it makes use of GitHub's https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/managing-releases-in-a-repository[releases feature].
+- A _changelog_ provides a simple list of the changes that have been made.
+They are available under `+https://github.com/<owner>/<repository>/releases/tag/<version>+` and make use of GitHub's https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/managing-releases-in-a-repository[releases feature].
 
 - The _release notes_ provide upgrade instructions and details about new features.
-It is available under `+https://github.com/<owner>/<repository>/wiki/<Project-Name>-<Major.Minor>-Release-Notes+`.
+They are available under `+https://github.com/<owner>/<repository>/wiki/<Project-Name>-<Major.Minor>-Release-Notes+`.
 
 - A _migration guide_ provides detailed instructions about how to migrate a specific feature or major version.
 They are available under `+https://github.com/<owner>/<repository>/wiki/<Project-Name>-<Name>-Migration-Guide+`.
-Links to the migration guides are also provide from the release notes.
+Links to a migration guide are also provide from the release notes.
 
 
 
@@ -34,7 +34,7 @@ Links to the migration guides are also provide from the release notes.
 A changelog provides a simple list of of all relevant issues that went into a release.
 They should be available under `+https://github.com/<owner>/<repository>/releases/tag/<version>+`.
 
-You can look at a the https://github.com/spring-projects/spring-boot/releases/tag/v2.3.0.RELEASE[Spring Boot v2.3.0 release] for a good example.
+You can look at https://github.com/spring-projects/spring-boot/releases/tag/v2.3.0.RELEASE[Spring Boot v2.3.0 release] for an example.
 
 The changelog should include the following sections:
 
@@ -117,10 +117,10 @@ The title should describe the work that needs to be done.
 Release Notes provide upgrade instructions, details about new features, and any new deprecations in the release.
 They should be available under `+https://github.com/<owner>/<repository>/wiki/<Project-Name>-<Major.Minor>-Release-Notes+`.
 
-You can look at a the https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.3-Release-Notes[Spring Boot 2.3 release notes] for a good example.
+You can look at https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.3-Release-Notes[Spring Boot 2.3 release notes] for an example.
 
 Release Notes are hand-crafted instructions specific to minor or major release (they are not required for patch releases).
-They are hosted on the WIKI so that they can be easily edited after the release has occurred (something that's would not be possible if they were in the reference documentation).
+They are hosted on the wiki so that they can be easily edited after the release has occurred (something that would not be possible if they were in the reference documentation).
 
 ==== Sections
 Release Notes should contain three main sections in the following order:
@@ -131,7 +131,7 @@ Release Notes should contain three main sections in the following order:
 
 The order is intentionally designed to put the most relevant information near the top of the document.
 
-The exact content of these sections will depend on the project, but we recommend if possible to add further sub-heading to help break up the document.
+The exact content of these sections will depend on the project, but we recommend if possible to add further sub-headings to help break up the document.
 Try to add subheadings in order of priority.
 For example, call-out any changes in core features before any of the lesser used ones.
 
@@ -145,9 +145,9 @@ The upgrading section should also list any bumps to minimum supported versions (
 
 If the user is only interested in upgrading a project, it should be possible for them to skip the remaining sections of the release notes.
 
-==== New and Noteworth Section
-The "New and Noteworth" section should be used to list new and interesting features in the release.
-As with the other sections, it's useful to add subheading to this section, and order them so that the most interesting features are higher.
+==== New and Noteworthy Section
+The "New and Noteworthy" section should be used to list new and interesting features in the release.
+As with the other sections, it's useful to add subheadings to this section, ordered so that the most interesting features come first.
 
 The last heading in the section is usually "Miscellaneous" which can contain a simple list of all the smaller changes.
 
@@ -156,7 +156,7 @@ The last heading in the section is usually "Miscellaneous" which can contain a s
 ==== Deprecations Section
 A lot of users will be working on projects that already contain many compiler generated warnings.
 As such, they won't always notice a few more deprecation warnings when they upgrade.
-Having a dedicated section that collections and lists project deprecations in one place is quite useful.
+Having a dedicated section that collects and lists project deprecations in one place is quite useful.
 
 The deprecations section doesn't usually need to go into a lot of depth.
 It's often better to provide details of how to migrate to new classes or methods directly in the Javadoc.

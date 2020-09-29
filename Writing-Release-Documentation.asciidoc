@@ -105,6 +105,10 @@ The title should describe the new functionality that has been added.
 ===== Dependency Upgrades
 The title should describe the project and the new version, for example "Upgrade to Spring Framework 4.3.15".
 
+It's helpful to keep a common format for all dependency update log messages.
+By consistently using the prefix "Upgrade to", it's easy to do `git log --grep` to search them.
+The consistent titles also allow the "Dependency Upgrades" section to be sorted alphabetically which makes them easier to scan.
+
 
 
 ===== Tasks
@@ -121,6 +125,11 @@ You can look at https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-
 
 Release Notes are hand-crafted instructions specific to minor or major release (they are not required for patch releases).
 They are hosted on the wiki so that they can be easily edited after the release has occurred (something that would not be possible if they were in the reference documentation).
+
+TIP: It's useful to provide a link from your published reference documentation to the release notes index page on the WIKI.
+This will help users find release notes if they happen to start with the reference documentation.
+
+
 
 ==== Sections
 Release Notes should contain three main sections in the following order:

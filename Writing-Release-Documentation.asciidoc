@@ -214,5 +214,5 @@ If you're setting up release notes for the first, you can follow this checklist:
 
 - [ ] Ensure that you have good GitHub labels applied to each issue.
 - [ ] Make sure to edit issue titles for consistency as they are fixed.
-- [ ] Attach a chagelog to each release (generated with the https://github.com/spring-io/github-changelog-generator[GitHub Changelog Generator] if possible).
+- [ ] Attach a changelog to each release (generated with the https://github.com/spring-io/github-changelog-generator[GitHub Changelog Generator] if possible).
 - [ ] Ensure that release notes are published at `+https://github.com/<owner>/<repository>/wiki/<Project-Name>-<Major.Minor>-Release-Notes+`.
